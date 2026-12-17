@@ -1,16 +1,15 @@
- Salut, je suis Christ Kouka
+ Salut, je suis Christ Gloire Kouka
 
-##  Développeur Web | Mobile
+##  Développeur Full stack junior
 
 Je donne vie à vos idées, du premier pixel à la mise en ligne.
 
 ### Services
-- **Développement Web** : Création de sites sur mesure (vitrines, e-commerce, portfolios)
-- **Développement Mobile** : Applications mobiles.
+- **Développement Web** : Création de sites (vitrines et dynamiques)
 - **Optimisation SEO** : Référencement naturel et administration de sites
 
 ### Mon portfolio
-👉 [christ kouka portofolio](https://christ-kouka-bless.vercel.app)
+👉 [christ gloire kouka portofolio](https://christ-kouka-bless.vercel.app)
 
 ### Contact
 - **LinkedIn** : [Christ Kouka](https://www.linkedin.com/in/christ-kouka-aa8863352)
