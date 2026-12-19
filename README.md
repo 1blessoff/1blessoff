@@ -16,4 +16,4 @@ Je donne vie à vos idées, du premier pixel à la mise en ligne.
 - **About.me** : [christ.kouka](https://about.me/christ.kouka)
 - **Discord** : [Christ kouka](https://discord.com/users/1534448261862129765)
 - *X* : [Christ kouka](https://https://x.com/christ_kouka)
-- - **Instagram ** : [Christ Gloire Kouka](https://www.instagram.com/christgloirekouka?fqnt=ODBuNW5ieXFjejhs)
+- **Instagram** : [Christ Gloire Kouka](https://www.instagram.com/christgloirekouka?fqnt=ODBuNW5ieXFjejhs)
